@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+chromadb
+pypdf
+langchain
+sentence-transformers
+python-dotenv
+requests
+torch
+torchvision
+torchaudio
+langchain_text_splitters
+python-multipart
